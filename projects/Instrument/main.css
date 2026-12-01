@@ -1,0 +1,130 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Kranky", serif;
+}
+
+.grass {
+  min-height: 100vh;
+  background-image: url("imgs/grass.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 60px;
+  margin: 0 0 10px;
+}
+
+p {
+  font-size: 40px;
+  margin: 0;
+}
+
+.animals {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 1200px;
+  margin: 60px auto 0;
+  gap: 20px;
+}
+
+.animal {
+  position: relative;
+  width: 460px;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.animal img {
+  display: block;
+  width: 100%;
+}
+
+.animal:hover {
+  transform: scale(1.2);
+}
+
+.animal.singing {
+  transform: scale(1.1);
+}
+
+.notes {
+  display: none;
+  position: absolute;
+  top: -40px;
+  left: 35%;
+  font-size: 42px;
+  color: black;
+}
+
+.animal.singing .notes {
+  display: block;
+}
+
+.stop-button {
+  margin-top: auto;
+  margin-bottom: 30px;
+  font-family: "Kranky", serif;
+  background-color: #f4ebc5;
+  border: 2px solid black;
+  border-radius: 30px;
+  padding: 15px 40px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.stop-button:hover {
+  background-color: #e5d99f;
+}
+
+@media (max-width: 650px) {
+
+  .grass {
+    padding: 25px 10px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .animals {
+    gap: 10px;
+    margin-top: 90px;
+  }
+
+  .animal {
+    width: 32%;
+  }
+
+  .notes {
+    font-size: 24px;
+    top: -25px;
+  }
+
+  .stop-button {
+    font-size: 16px;
+    padding: 12px 30px;
+    margin-bottom: 20px;
+  }
+
+}

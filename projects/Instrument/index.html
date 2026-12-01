@@ -1,38 +1,37 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Animal Choir</title>
-
-  <link rel="stylesheet" href="main.css">
+	<link rel="stylesheet" href="main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Kranky&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  <div class="meadow">
-
+  <div class="grass">
     <h1>ANIMAL CHOIR</h1>
+
     <p>Click the animals to make them sing!</p>
+    <p>Click again to stop</p>
 
     <div class="animals">
+	<button class="animal goose">
+        <span class="notes">♫ ♪</span>
+        <img src="imgs/goose.png" alt="Goose">
+      </button>
 
       <button class="animal cat">
         <span class="notes">♪ ♫</span>
-        <img src="img/cat.png" alt="Cat">
-      </button>
-
-      <button class="animal goose">
-        <span class="notes">♫ ♪</span>
-        <img src="img/goose.png" alt="Goose">
+        <img src="imgs/cat.png" alt="Cat">
       </button>
 
       <button class="animal dog">
-        <span class="notes">♪ ♫</span>
-        <img src="img/dog.png" alt="Dog">
+        <span class="notes">♫ ♪</span>
+        <img src="imgs/dog.png" alt="Dog">
       </button>
 
     </div>
@@ -40,6 +39,7 @@
     <button class="stop-button">STOP ALL</button>
 
   </div>
+
 
   <script src="https://unpkg.com/tone@15.1.22/build/Tone.js"></script>
   <script src="main.js"></script>
